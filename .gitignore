@@ -7,3 +7,10 @@ run.sh
 !.gitattributes
 !.github
 CLAUDE.md
+node_modules/
+.next/
+dist/
+.env
+deploy/*.env
+data/
+__pycache__/
